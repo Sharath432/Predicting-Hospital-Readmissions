@@ -41,8 +41,8 @@ Interpretation and communication of results for clinical relevance
 Metric	Training Set	Testing Set
 Accuracy	92%	90%
 ROC-AUC	72%	66%
-Churn Class Recall	95%	81%
-Churn Class F1-Score	62%	49%
+Readmission Class Recall	95%	81%
+Readmission Class F1-Score	62%	49%
 Best Model	✅ XGBoost	✅ XGBoost
 
 🏆 XGBoost was selected as the final model due to its balance of accuracy, recall, and robustness on both training and testing data.
@@ -70,7 +70,7 @@ Edit
  ┣ 📜Predicting_Hospital_Readmissions.ipynb
  ┗ 📜README.md
 ✅ Future Work
-Improve precision for "churn" class via cost-sensitive learning
+Improve precision for "Readmission" class via cost-sensitive learning
 
 Deploy model using Flask or Streamlit
 
